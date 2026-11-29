@@ -14,7 +14,7 @@ I build AI systems that work without supervision: agents that use tools through 
 
 ## 🚀 What I Build
 
-| | |
+|---|---|
 | 🤖 **Autonomous AI agents** | Agents that plan, call tools, retrieve knowledge, and complete multi-step tasks |
 | 🔌 **MCP servers & integrations** | Connect LLMs to real business data and tools through the Model Context Protocol |
 | 🎙️ **Voice & calling agents** | Sub-second voice agents with real-time speech-to-speech and barge-in interruption |
