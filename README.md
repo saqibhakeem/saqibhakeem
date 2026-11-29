@@ -75,7 +75,7 @@ A fully automated system that forecasts Karachi's air quality **24, 48, and 72 h
 - Diagnosed a seasonal regime shift that made every model lose to a naive baseline, then fixed it with a 45-day rolling training window: **Ridge RMSE 5.75 vs 7.26 baseline**
 - Streamlit dashboard with hazard alerts, SHAP explanations, and a backtested accuracy tracker
 - **Stack:** Python, scikit-learn, TensorFlow, Hopsworks, GitHub Actions, Streamlit, SHAP
-- 🔗 [Repository](ADD_LINK)
+- 🔗 [Repository](https://github.com/saqibhakeem/Air-Quality-Index-Predictor.git)
 
 ### 🦷 Dental Diagnostics AI
 A computer vision model for dental X-ray diagnosis, built with clinical staff input and validated against their requirements.
