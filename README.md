@@ -39,6 +39,16 @@ A multi-tenant B2B SaaS platform that replaces manual call centers with autonomo
 - **Stack:** Python, FastAPI, AsyncGroq, OpenAI-GPT OSS 120B, Whisper, Meta WhatsApp Cloud API, Twilio Voice, React 19, TypeScript, Vite, Tailwind CSS v4, SQLAlchemy, Pytest
 - 🔗 [Repository](https://github.com/saqibhakeem/VanGuardCOD.git)
 
+### 🚨 TraceLine: Incident Response and Grounded RAG Runbook Agent
+A multi-tenant incident-response platform that helps on-call engineers investigate outages, retrieve verified runbook procedures, and generate post-mortems without fabricated remediation commands.
+- **3-agent asynchronous incident pipeline:** Groq-powered triage, research, and post-mortem agents coordinate incident analysis and closed-loop knowledge updates.
+- **Grounded runbook RAG:** Structure-aware chunking and local FastEmbed embeddings retrieve tenant-specific knowledge from Supabase PostgreSQL + `pgvector`.
+- **Strict hallucination guardrail:** A similarity threshold refuses to return remediation steps when the runbook evidence does not meet the required match.
+- **Production-ready SaaS surfaces:** React 18 web console, Flutter mobile companion, FastAPI backend, JWT authentication, multi-tenant isolation, and source-cited responses.
+- **Deployment:** Live web app on Vercel and FastAPI backend on Render.
+- **Stack:** Python, FastAPI, AsyncGroq, FastEmbed, Supabase, PostgreSQL, pgvector, React 18, TypeScript, Vite, Flutter, Docker
+- 🔗 [Live Demo](https://traceline-rose.vercel.app) · [Repository](https://github.com/saqibhakeem/TraceLine_Incident-Response-and-RAG-RunBook)
+
 ### 🍽️ Restaurant MCP + RAG System
 An MCP server that gives an AI agent live access to restaurant data (menu, availability, and knowledge base) combined with RAG for accurate, grounded answers.
 - Exposes restaurant operations as tools an agent can call
@@ -90,13 +100,13 @@ A computer vision model for dental X-ray diagnosis, built with clinical staff in
 
 **Backend & APIs:** Python · FastAPI · AsyncIO · Django · REST APIs · WebSockets · Meta WhatsApp Cloud API · Twilio Telephony
 
-**Frontend & Visuals:** React 19 · TypeScript · Vite · Tailwind CSS · WebAudio API
+**Frontend & Visuals:** React 19 · React 18 · TypeScript · Vite · Tailwind CSS · Flutter · WebAudio API
 
 **ML & Deep Learning:** PyTorch · TensorFlow · scikit-learn · YOLO · SHAP · NLP · Computer Vision
 
 **MLOps & Deployment:** Docker · GitHub Actions · CI/CD · Hopsworks · Streamlit
 
-**Data:** PostgreSQL · SQLite (aiosqlite) · MySQL · MongoDB · ChromaDB · SQLAlchemy 2.0 · Pandas · NumPy
+**Data:** PostgreSQL · pgvector · Supabase · SQLite (aiosqlite) · MySQL · MongoDB · ChromaDB · SQLAlchemy 2.0 · Pandas · NumPy
 
 ---
 
