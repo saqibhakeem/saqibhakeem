@@ -28,6 +28,16 @@ I build AI systems that work without supervision: agents that use tools through 
 
 ## 🛠️ Featured Systems
 
+### 🚨 TraceLine: Incident Response and Grounded RAG Runbook Agent
+A multi-tenant incident-response platform that helps on-call engineers investigate outages, retrieve verified runbook procedures, and generate post-mortems without fabricated remediation commands.
+- **3-agent asynchronous incident pipeline:** Groq-powered triage, research, and post-mortem agents coordinate incident analysis and closed-loop knowledge updates.
+- **Grounded runbook RAG:** Structure-aware chunking and local FastEmbed embeddings retrieve tenant-specific knowledge from Supabase PostgreSQL + `pgvector`.
+- **Strict hallucination guardrail:** A similarity threshold refuses to return remediation steps when the runbook evidence does not meet the required match.
+- **Production-ready SaaS surfaces:** React 18 web console, Flutter mobile companion, FastAPI backend, JWT authentication, multi-tenant isolation, and source-cited responses.
+- **Deployment:** Live web app on Vercel and FastAPI backend on Render.
+- **Stack:** Python, FastAPI, AsyncGroq, FastEmbed, Supabase, PostgreSQL, pgvector, React 18, TypeScript, Vite, Flutter, Docker
+- 🔗 [Live Demo](https://traceline-rose.vercel.app) · [Repository](https://github.com/saqibhakeem/TraceLine_Incident-Response-and-RAG-RunBook)
+
 ### 🛡️ VanguardCOD: Autonomous Voice & WhatsApp AI for E-Commerce COD
 A multi-tenant B2B SaaS platform that replaces manual call centers with autonomous voice and WhatsApp AI to verify Cash-on-Delivery (COD) orders, capture landmarks, negotiate address alterations, and eliminate Return-to-Origin (RTO) losses in emerging markets.
 - **Ultra-low latency ($\le 650\text{ ms}$) voice pipeline:** Built a framework-less AsyncGroq runtime (Whisper Large v3 Turbo, LLaMA 3.3 70B, Orpheus TTS) with hardware-level RMS barge-in interruption.
@@ -38,16 +48,6 @@ A multi-tenant B2B SaaS platform that replaces manual call centers with autonomo
 - **Production-grade reliability:** 71 automated async tests ($100\%$ pass rate) covering telephony, agents, and multi-tenant isolation.
 - **Stack:** Python, FastAPI, AsyncGroq, OpenAI-GPT OSS 120B, Whisper, Meta WhatsApp Cloud API, Twilio Voice, React 19, TypeScript, Vite, Tailwind CSS v4, SQLAlchemy, Pytest
 - 🔗 [Repository](https://github.com/saqibhakeem/VanGuardCOD.git)
-
-### 🚨 TraceLine: Incident Response and Grounded RAG Runbook Agent
-A multi-tenant incident-response platform that helps on-call engineers investigate outages, retrieve verified runbook procedures, and generate post-mortems without fabricated remediation commands.
-- **3-agent asynchronous incident pipeline:** Groq-powered triage, research, and post-mortem agents coordinate incident analysis and closed-loop knowledge updates.
-- **Grounded runbook RAG:** Structure-aware chunking and local FastEmbed embeddings retrieve tenant-specific knowledge from Supabase PostgreSQL + `pgvector`.
-- **Strict hallucination guardrail:** A similarity threshold refuses to return remediation steps when the runbook evidence does not meet the required match.
-- **Production-ready SaaS surfaces:** React 18 web console, Flutter mobile companion, FastAPI backend, JWT authentication, multi-tenant isolation, and source-cited responses.
-- **Deployment:** Live web app on Vercel and FastAPI backend on Render.
-- **Stack:** Python, FastAPI, AsyncGroq, FastEmbed, Supabase, PostgreSQL, pgvector, React 18, TypeScript, Vite, Flutter, Docker
-- 🔗 [Live Demo](https://traceline-rose.vercel.app) · [Repository](https://github.com/saqibhakeem/TraceLine_Incident-Response-and-RAG-RunBook)
 
 ### 🍽️ Restaurant MCP + RAG System
 An MCP server that gives an AI agent live access to restaurant data (menu, availability, and knowledge base) combined with RAG for accurate, grounded answers.
