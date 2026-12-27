@@ -61,22 +61,18 @@ A voice agent that holds natural phone conversations, handles customer queries, 
 - Low-latency, natural-sounding speech
 - Tool calling to fetch information and take actions mid-call
 - **Stack:** ElevenLabs Conversational AI, Python, LLM tool calling
-- 🔗 [Repository / Demo](ADD_LINK)
 
 ### 🎙️ Voice Bot
 A speech-in, speech-out assistant that understands spoken requests and answers in real time.
 - **Stack:** Speech-to-text, LLM, text-to-speech, Python
-- 🔗 [Repository / Demo](ADD_LINK)
 
 ### 💬 WhatsApp Bot
 An automated WhatsApp assistant that handles customer conversations and workflows around the clock.
 - **Stack:** WhatsApp API, Python, FastAPI, LLM
-- 🔗 [Repository / Demo](ADD_LINK)
 
 ### 📄 Document Intelligence Workspace (PDF RAG)
 Upload PDFs and ask questions. Answers are grounded in the document content.
 - **Stack:** FastAPI, ChromaDB, LangChain, sentence-transformers, Groq API, React
-- 🔗 [Repository](ADD_LINK)
 
 ### 🌫️ AQI Forecasting Pipeline (Serverless MLOps)
 A fully automated system that forecasts Karachi's air quality **24, 48, and 72 hours ahead**.
