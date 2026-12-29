@@ -6,6 +6,7 @@ I build AI systems that work without supervision: agents that use tools through 
 
 📍 Karachi, Pakistan  |  🎓 Computer Science |  📬 saqibhakeem45@gmail.com
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-saqibhakeem.me-134751)](https://saqibhakeem.me)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/saqib-hakeem-cs/)
 [![Email](https://img.shields.io/badge/Email-Hire%20Me-D14836?logo=gmail&logoColor=white)](mailto:saqibhakeem45@gmail.com)
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-Chat-25D366?logo=whatsapp&logoColor=white)](https://wa.me/923191395519)
